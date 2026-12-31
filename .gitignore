@@ -1,0 +1,10 @@
+.DS_Store
+/build/
+/dist/
+# Early sketches, kept locally
+/logo/*
+!/logo/final/
+/logo/final/preview.png
+/previews/
+/preview.html
+/overview.html
